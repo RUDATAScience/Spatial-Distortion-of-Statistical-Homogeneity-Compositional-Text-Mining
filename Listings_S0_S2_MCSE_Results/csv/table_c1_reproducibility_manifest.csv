@@ -1,0 +1,8 @@
+Listing_ID,Executable_Script,Output_CSV,Replications_T,RNG_Scheme,Max_Observed_MCSE,Python_Version,NumPy_SciPy_Sklearn
+Core Kernel,core_compositional_tda.py,table_s0_precision_audit.csv,Exact + 2x10^6 MC check,PCG64 default_rng(42),0.0,3.13.18,2.4.6 / 1.16.3 / 1.6.1
+Listing S0 (Part A),Listing_S0_simplex_collapse.py,table_s0a_h1_h3_mcse.csv,"T=50-100 (ambient), T=20 (UMAP/H1)","SeedSequence([42, 100/101, step, D, t])",0.0300477436122891,3.13.18,2.4.6 / 1.16.3 / 1.6.1
+Listing S0 (Part B),Listing_S0_simplex_collapse.py,table_s0b_sigmoid_phase_transition.csv; table_s0b_phase_grid_points.csv,"T=120 per (alpha, D) grid point","SeedSequence([42, 102, a_idx, D, t])",0.04563720663701526,3.13.18,2.4.6 / 1.16.3 / 1.6.1
+Listing S1 (Part A),Listing_S1_truncation_smoothing.py,table_s1a_h4_fractal_truncation_mcse.csv,"T=30-60 per (D, p, alpha)","SeedSequence([42, 200, d_idx, p_idx, a_idx, t])",0.05043557321136597,3.13.18,2.4.6 / 1.16.3 / 1.6.1
+Listing S1 (Part B),Listing_S1_truncation_smoothing.py,table_s1b_val1_smoothing_chimera_mcse.csv,"T=40-80 (TDA), T=20 (UMAP)","SeedSequence([42, 210/211, s_idx, d_idx, t])",0.03433351791606587,3.13.18,2.4.6 / 1.16.3 / 1.6.1
+Listing S2 (Part A),Listing_S2_illusion_calibration.py,table_s2a_val3_silhouette_illusion_mcse.csv; table_s2b_val3_spike_sensitivity_grid.csv,"T=40-80 per (D, delta, M)","SeedSequence([42, 300/305, ...])",0.0067558817795665554,3.13.18,2.4.6 / 1.16.3 / 1.6.1
+Listing S2 (Part B),Listing_S2_illusion_calibration.py,table_s2c_val2_scale_invariance_mcse.csv; table_s2d_tau_safe_threshold_calibration.csv,T=40-120 (Val.2); T=80 x B_perm=99 (Calibration),"SeedSequence([42, 310/320, ...])",0.007860476184654982,3.13.18,2.4.6 / 1.16.3 / 1.6.1

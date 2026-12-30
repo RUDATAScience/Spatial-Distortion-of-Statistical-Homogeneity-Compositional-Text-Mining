@@ -1,0 +1,6 @@
+Listing_ID,Executable_Script,Output_CSV,Replications_T,RNG_Scheme,Max_Observed_MCSE,Python_Version,NumPy_SciPy_Sklearn
+Listing S3 (Part A),Listing_S3_macro_n_landmark.py,table_s3a_macro_n_invariance_mcse.csv,"Sequential t=20-40 (MCSE <= 0.015) up to N=50,000","SeedSequence([42, 3001, K, N, t])",0.0021303005751381193,3.13.18,2.4.6 / 1.16.3 / 1.6.1
+Listing S3 (Part B),Listing_S3_macro_n_landmark.py,table_s3b_landmark_tda_scalability.csv,"T=10-20 per N in [400, 25,000] (L=120 landmarks)","SeedSequence([42, 3002, N, t])",0.13400576794395594,3.13.18,2.4.6 / 1.16.3 / 1.6.1
+Listing S4 (Part A & B),Listing_S4_controlled_minority.py,table_s4a_controlled_minority_power_ari.csv; table_s4b_minority_fraction_scan.csv,T=25-50 (D x Delta_sep x rho); T=60 (pi_min scan),"SeedSequence([42, 4001/4002, ...])",0.0511730935500151,3.13.18,2.4.6 / 1.16.3 / 1.6.1
+Listing S5 (Part A),Listing_S5_ten_pipeline_coda.py,table_s5a_ten_pipeline_nlp_benchmark.csv,T=20-40 across 10 NLP/CoDA pipelines (T=15 UMAP),PCG64 default_rng(42 + D + t),0.04327655727157233,3.13.18,2.4.6 / 1.16.3 / 1.6.1
+Listing S5 (Part B),Listing_S5_ten_pipeline_coda.py,table_s5b_coda_zero_imputation_benchmark.csv,"T=15-30 across 5 CoDA zero methods (D up to 25,000)","SeedSequence([42, 5002, d_idx, D, t])",0.019118436018306005,3.13.18,2.4.6 / 1.16.3 / 1.6.1

@@ -1,0 +1,4 @@
+Listing_ID,Executable_Script,Output_CSV,Replications_T,RNG_Scheme,Max_Observed_MCSE,Python_Version,NumPy_SciPy_Sklearn
+Listing S6A,Listing_S6A_real_corpus_routeA.py,table_s6a_provenance_summary.csv,"N=1000 observed posts (D_core=250, D_aux=250)",PCG64 default_rng(42),0.0,3.13.18,2.4.6 / 1.16.3 / 1.6.1
+Listing S6B (Protocol A & B),Listing_S6B_protocol_AB_validation.py,table_s6b_protocol_AB_split_validation.csv; table_s6c_protocol_AB_sensitivity.csv,"B=200 paired bootstraps; 100 order permutations; K_clus in {4,5,6}",Seed 42 (Protocol A) & Seed 42+9001 (Protocol B fillers),0.016332014199679546,3.13.18,2.4.6 / 1.16.3 / 1.6.1
+Listing S6B (Real Illusion & Minority),Listing_S6B_protocol_AB_validation.py,table_s6d_real_outlier_illusion_audit.csv; table_s6e_real_minority_tda_audit.csv,B=200 outlier bootstraps; T=60 draws vs. B_ref=199 split-half null,"Seed 42+700 (Illusion), 42+777 (Null Ref), 42+2000 (Minority)",0.06440611887195306,3.13.18,2.4.6 / 1.16.3 / 1.6.1

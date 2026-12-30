@@ -1,0 +1,6 @@
+Check_ID,Description,Theoretical_Target,Computed_Value,Abs_Error,Status
+A1_Naive_Cosine_m1e8,Standard 1 - dot/(||u||||v||) at m=1e8 (catastrophic cancellation),1e-16,0.0,1e-16,CATASTROPHIC_ZERO_COLLAPSE
+A2_Chord_Cosine_m1e8,Float64 unit-chord cosine identity 0.5*||u_hat - v_hat||^2 at m=1e8,1e-16,1.0000000000000001e-16,1.232595164407831e-32,PASS
+A3_H0_Wasserstein_DP_vs_Hungarian,1D Prefix-Min DP H0 Wasserstein vs Hungarian linear_sum_assignment (N=200),670.0856547837428,670.0856547837423,5.684341886080801e-13,PASS
+A4_Prop3_Aitchison_Hub_Invariance,Exact invariance of Aitchison MST Chimera Gap under m=1000x hub burst,5.169157271388664,5.1691572713886655,1.7763568394002505e-15,PASS
+A5_Prop4_LogUniform_Variance,"Closed-form Var(ln U(0.01,0.20)) vs 2x10^6 Monte Carlo draw",0.5028026673233815,0.5021407380315893,0.000661929291792207,PASS
